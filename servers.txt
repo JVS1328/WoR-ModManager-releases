@@ -1,0 +1,15 @@
+# Modded servers shown on the manager's Modded Servers tab. Lines starting with # are ignored.
+#
+# One block per server:
+#   server <name>      starts a block; use the exact name players see in the in-game server browser
+#   note <text>        optional, one line shown on the card (schedule, Discord link)
+#   red <mod id>       a Red's Corner mod: the repo name from catalog.txt, e.g. WoR-MAW-releases
+#   nexus <id>         a Nexus mod: the number in its link, e.g. 3 for nexusmods.com/warofrights/mods/3
+#
+# Server owners get this block from the manager: Servers tab -> Copy sign-up text, then DM it to jvsr on Discord.
+#
+# Example (remove the # signs to list it):
+# server 59thNY Drill Server
+# note Drill nights Fridays 8pm EST - discord.gg/example
+# red WoR-MAW-releases
+# nexus 3

@@ -1,4 +1,3 @@
-WoR Mod Manager 1.4.3
+WoR Mod Manager 1.6.0
 
-- Fixed: Customize uniforms no longer crashes ("A new guard page for the stack cannot be created") when you change many uniforms at once.
-- Save now keeps the Customize uniforms window open, so you can save and carry on editing. It shows when it last saved, and closing the window with unsaved changes asks first.
+- The uniform preview now looks like the game: lit like a clear day in War of Rights, with the game's own exposure, bloom and colour curve (taken from the game's shaders), in front of a hazy sky instead of the dark studio.

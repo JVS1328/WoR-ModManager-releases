@@ -1,3 +1,4 @@
-WoR Mod Manager 1.6.1
+WoR Mod Manager 1.7.0
 
-- The uniform preview's exposure, bloom and light now follow the game's own engine code (read from WarOfRights.exe) instead of values matched by eye.
+- Client-side mods that install a DLL into bin\win_x64 (like AdminPlus) are now supported. Add one the same way as any mod — drop the file or install it from Red's Corner — and it enables, disables and uninstalls like the rest. These mods are client-only, so the manager won't offer them for a server.
+- AdminPlus is now in Red's Corner.

@@ -1,4 +1,12 @@
-WoR Mod Manager 1.7.0
+WoR Mod Manager 1.8.0
 
-- Client-side mods that install a DLL into bin\win_x64 (like AdminPlus) are now supported. Add one the same way as any mod — drop the file or install it from Red's Corner — and it enables, disables and uninstalls like the rest. These mods are client-only, so the manager won't offer them for a server.
-- AdminPlus is now in Red's Corner.
+- DLL mods now go through one WoR Mod Loader, so any number of them can be installed side by side. The loader is a
+  single winmm.dll in bin\win_x64 and the mods sit in bin\win_x64\mods. The manager installs the loader for you the
+  first time you add a DLL mod, and the new Mod Loader button at the top shows it and lets you install, update or
+  remove it. It stays installed until you remove it, so other people's DLL mods can use it too.
+- AdminPlus, Greatcoats and Melee Mode for Cav move to the loader on their next update, with nothing to do on your part.
+- DLL mods you installed by hand are found and shown: ours as installed, anyone else's as unmanaged mods you can
+  remove. Another mod's proxy DLL (dinput8.dll, version.dll and the like) can be moved to the loader with "Load with
+  the Mod Loader", and put back with "Move back". Tools like ReShade are never touched.
+- ReShade's on/off switch only ever renames ReShade itself, never another mod's DLL.
+- You can drop a .dll file onto the manager to add it.

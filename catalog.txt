@@ -13,3 +13,5 @@ https://github.com/JVS1328/WoR-1812-releases
 https://github.com/JVS1328/WoR-AdminPlus-releases
 
 https://github.com/JVS1328/WoR-Greatcoats-releases
+
+https://github.com/JVS1328/WoR-MeleeModeForCav-releases

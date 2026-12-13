@@ -15,3 +15,5 @@ https://github.com/JVS1328/WoR-AdminPlus-releases
 https://github.com/JVS1328/WoR-Greatcoats-releases
 
 https://github.com/JVS1328/WoR-MeleeModeForCav-releases
+
+https://github.com/JVS1328/WoR-ExpandedChat-releases

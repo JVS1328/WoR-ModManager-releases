@@ -21,3 +21,5 @@ https://github.com/JVS1328/WoR-ExpandedChat-releases
 https://github.com/JVS1328/WoR-Quartermaster-releases
 
 https://github.com/JVS1328/WoR-SoundsOfWar-releases
+
+https://github.com/JVS1328/WoR-ModelViewer-releases

@@ -1,4 +1,4 @@
-WoR Mod Manager 1.8.1
+WoR Mod Manager 1.9.0
 
-- If you have Melee Mode for Cav 1.0.0, its old winmm.dll sits where the Mod Loader goes. The Mod Loader button and the
-  install message now say so: update Melee Mode for Cav in Red's Corner and the loader goes in with it.
+- Uniforms: a new "Show vanilla (without mods)" box above the 3D preview shows the uniform with the game's own
+  textures and models, the way players without your skin mods see it. Untick it to see your mods' look again.

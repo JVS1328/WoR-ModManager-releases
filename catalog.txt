@@ -10,6 +10,8 @@ https://github.com/JVS1328/WoR-AuthenticAntietam-releases
 
 https://github.com/JVS1328/WoR-1812-releases
 
+https://github.com/JVS1328/WoR-1776-releases
+
 https://github.com/JVS1328/WoR-AdminPlus-releases
 
 https://github.com/JVS1328/WoR-Greatcoats-releases

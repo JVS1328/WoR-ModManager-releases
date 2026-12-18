@@ -1,4 +1,8 @@
-WoR Mod Manager 1.9.0
+WoR Mod Manager 1.9.5
 
-- Uniforms: a new "Show vanilla (without mods)" box above the 3D preview shows the uniform with the game's own
-  textures and models, the way players without your skin mods see it. Untick it to see your mods' look again.
+- Uniforms: with a reskin mod like American Revolution, the game's own name shown beside each item is now the right one.
+  It follows the in-game menu order (the "23/27"), so every vanilla combination can be picked again, like the
+  colonel's braids on a kepi.
+- Uniforms: items the game itself names alike (two "Belt Sash Officer"s with different buckles) are numbered, "#2".
+- Uniforms: a regiment with two uniforms of one name shows the ranks that wear each, like
+  "10th Continental - Lieutenant (2nd Lt, 1st Lt)" and "(Capt)".
